@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:18:16.742383+00:00",
+  "generated_at": "2026-12-02T16:44:23.379496+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -855,12 +855,12 @@
     ],
     "US": [
       {
-        "ticker": "TDY",
-        "name": "Teledyne Technologies",
+        "ticker": "ASML",
+        "name": "ASML",
         "market": "US",
         "currency": "USD",
-        "current_price": 664.62,
-        "overall_score": 72.1,
+        "current_price": 1312.42,
+        "overall_score": 75.3,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -870,57 +870,57 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 85.6,
+            "score": 95.3,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +33% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 75.8,
-            "horizon": "중기",
-            "reason": "연관 대장주 Coherent Corp. 최근 5일 +23% 급등, 본 종목은 +5%에 그쳐 갭 존재 — 동시점 상관 0.51(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 82.7,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 103.9·PBR 15.6 대비 PER 27.5·PBR 2.3로 79% 저평가, ROE 9%·영업이익률 20%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 46.1,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +7.8% 상회 (발표 58일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +38% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 46.9,
+            "score": 84.5,
             "horizon": "단기",
-            "reason": "RSI 60, 볼린저밴드 위치 92%(하단 지지)",
+            "reason": "RSI 38(과매도 반등), MACD 골든크로스 발생, 볼린저밴드 위치 24%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 78.4,
+            "horizon": "중기",
+            "reason": "연관 대장주 Coherent Corp. 최근 5일 +32% 급등, 본 종목은 -2%에 그쳐 갭 존재 — 동시점 상관 0.64(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 54.0,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +17.1% 상회 (발표 59일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 86.8,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 103.9·PBR 15.6 대비 PER 44.0·PBR 14.5로 32% 저평가, ROE 42%·영업이익률 35%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
         ]
       },
       {
-        "ticker": "OXY",
-        "name": "Occidental Petroleum",
+        "ticker": "LITE",
+        "name": "Lumentum",
         "market": "US",
         "currency": "USD",
-        "current_price": 55.86,
-        "overall_score": 71.8,
+        "current_price": 575.58,
+        "overall_score": 73.8,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -932,103 +932,43 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +52% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +126% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 97.5,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 15.1·PBR 3.1 대비 PER 6.5·PBR 1.1로 60% 저평가, ROE 21%·영업이익률 31%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 62.7,
+            "key": "rumor",
+            "label": "호재 모멘텀",
+            "score": 45.0,
             "horizon": "단기",
-            "reason": "RSI 46, MACD 골든크로스 발생, 볼린저밴드 위치 49%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 55.7,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.1%p 변화, 직전 실적 컨센서스 +29.3% 상회 (발표 57일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "NWSA",
-        "name": "News Corp (Class A)",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 25.75,
-        "overall_score": 67.4,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 27.0,
-            "horizon": "단기",
-            "reason": "'Communication Services' 테마 거래량이 평소 대비 0.9배 급증, 섹터 강도 상위 32%",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 62.5,
-            "horizon": "단기",
-            "reason": "RSI 38(과매도 반등), 볼린저밴드 위치 34%(하단 지지)",
-            "risk": "보통",
+            "reason": "거래량 20일 평균 대비 0.4배, 최근 5일 +18%, 뉴스량 20.4배·감성 급등 — 검증되지 않은 단기 모멘텀(고위험)",
+            "risk": "높음",
             "available": true
           },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 72.6,
+            "score": 79.3,
             "horizon": "중기",
-            "reason": "연관 대장주 Pinterest 최근 5일 +26% 급등, 본 종목은 +1%에 그쳐 갭 존재 — 동시점 상관 0.36(시차 추종관계 약함)",
+            "reason": "연관 대장주 Coherent Corp. 최근 5일 +32% 급등, 본 종목은 +18%에 그쳐 갭 존재 — 동시점 상관 0.84(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 63.0,
+            "horizon": "단기",
+            "reason": "RSI 46, 볼린저밴드 위치 60%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
-            "score": 49.5,
+            "score": 49.7,
             "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.8%p 변화, 직전 실적 컨센서스 +7.0% 상회 (발표 57일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 49.3,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +15% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 68.3,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 35.1·PBR 16.8 대비 PER 25.2·PBR 1.7로 59% 저평가, ROE 7%·영업이익률 12%로 수익성 양호",
+            "reason": "애널리스트 강세 비중 +0.8%p 변화, 직전 실적 컨센서스 +6.9% 상회 (발표 56일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
             "available": true
           }
@@ -1039,38 +979,47 @@
         "name": "Jabil",
         "market": "US",
         "currency": "USD",
-        "current_price": 258.54,
-        "overall_score": 66.2,
-        "target_horizon": "중기",
-        "primary_criterion": "beneficiary",
-        "primary_label": "간접 수혜주(리드-래그)",
+        "current_price": 256.2,
+        "overall_score": 67.7,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
         "risk_level": "보통",
         "pick_type": "core",
         "reasons": [
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 25.0,
+            "horizon": "단기",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 0.3배 급증, 섹터 강도 상위 38%",
+            "risk": "보통",
+            "available": true
+          },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
             "score": 79.9,
             "horizon": "중기",
-            "reason": "연관 대장주 Coherent Corp. 최근 5일 +23% 급등, 본 종목은 +7%에 그쳐 갭 존재 — 동시점 상관 0.71(시차 추종관계 약함)",
+            "reason": "연관 대장주 Coherent Corp. 최근 5일 +32% 급등, 본 종목은 +13%에 그쳐 갭 존재 — 동시점 상관 0.71(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 55.8,
+            "score": 57.1,
             "horizon": "단기",
-            "reason": "RSI 52, 볼린저밴드 위치 75%(하단 지지)",
+            "reason": "RSI 51, 볼린저밴드 위치 75%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 77.2,
+            "score": 71.2,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +29% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +26% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1095,81 +1044,159 @@
         ]
       },
       {
-        "ticker": "EXE",
-        "name": "Expand Energy",
+        "ticker": "ROK",
+        "name": "Rockwell Automation",
         "market": "US",
         "currency": "USD",
-        "current_price": 87.78,
-        "overall_score": 65.3,
+        "current_price": 402.53,
+        "overall_score": 65.0,
         "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
+        "primary_criterion": "quant",
+        "primary_label": "퀀트·차트 신호",
         "risk_level": "보통",
         "pick_type": "core",
         "reasons": [
           {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 25.0,
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 57.8,
             "horizon": "단기",
-            "reason": "'Energy' 테마 거래량이 평소 대비 0.9배 급증, 섹터 강도 상위 38%",
+            "reason": "RSI 50, 볼린저밴드 위치 64%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 9/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 98.7,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.10 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 60.4,
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
             "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.6%p 변화, 직전 실적 컨센서스 +14.1% 상회 (발표 55일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 73.4,
+            "horizon": "중기",
+            "reason": "연관 대장주 Bloom Energy 최근 5일 +43% 급등, 본 종목은 +5%에 그쳐 갭 존재 — 동시점 상관 0.40(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 45.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +13% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 89.1,
+            "score": 48.3,
             "horizon": "장기",
-            "reason": "업종 평균 PER 15.1·PBR 3.1 대비 PER 7.4·PBR 1.4로 53% 저평가, ROE 14%·영업이익률 26%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 45.0,
-            "horizon": "단기",
-            "reason": "RSI 53, 볼린저밴드 위치 69%(하단 지지)",
+            "reason": "업종 평균 PER 28.5·PBR 9.6 대비 PER 34.9·PBR 10.8로 0% 저평가, ROE 33%·영업이익률 15%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
         ]
       },
       {
-        "ticker": "Q",
-        "name": "Qnity Electronics",
+        "ticker": "HWM",
+        "name": "Howmet Aerospace",
         "market": "US",
         "currency": "USD",
-        "current_price": 119.78,
-        "overall_score": 84.0,
+        "current_price": 227.88,
+        "overall_score": 64.7,
+        "target_horizon": "중기",
+        "primary_criterion": "beneficiary",
+        "primary_label": "간접 수혜주(리드-래그)",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 71.4,
+            "horizon": "중기",
+            "reason": "연관 대장주 Bloom Energy 최근 5일 +43% 급등, 본 종목은 +8%에 그쳐 갭 존재 — 동시점 상관 0.31(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 72.1,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +4.5%p 변화, 직전 실적 컨센서스 +5.7% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 83.3,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 7개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "roic",
+            "label": "자본효율(ROIC)",
+            "score": 87.9,
+            "horizon": "장기",
+            "reason": "ROIC 17.2% vs WACC 9.0% → 스프레드 +8.2%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 48.7,
+            "horizon": "단기",
+            "reason": "RSI 58, 볼린저밴드 위치 93%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 66.8,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.03 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 55.0,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 28.5·PBR 9.6 대비 PER 43.6·PBR 15.4로 0% 저평가, ROE 37%·영업이익률 28%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "FLEX",
+        "name": "Flex Ltd.",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 78.98,
+        "overall_score": 86.3,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1181,7 +1208,76 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +46% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +47% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "rumor",
+            "label": "호재 모멘텀",
+            "score": 45.0,
+            "horizon": "단기",
+            "reason": "거래량 20일 평균 대비 0.1배, 최근 5일 +19%, 뉴스량 4.0배·감성 급등 — 검증되지 않은 단기 모멘텀(고위험)",
+            "risk": "높음",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 91.4,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +5.2%p 변화, 직전 실적 컨센서스 +10.4% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 73.7,
+            "horizon": "중기",
+            "reason": "연관 대장주 Coherent Corp. 최근 5일 +32% 급등, 본 종목은 +19%에 그쳐 갭 존재 — 동시점 상관 0.65(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 57.7,
+            "horizon": "단기",
+            "reason": "RSI 50, 볼린저밴드 위치 79%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 64.0,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 103.9·PBR 15.6 대비 PER 24.0·PBR 4.7로 74% 저평가, ROE 10%·영업이익률 5%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "Q",
+        "name": "Qnity Electronics",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 119.09,
+        "overall_score": 84.3,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 100.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +45% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1190,7 +1286,7 @@
             "label": "간접 수혜주(리드-래그)",
             "score": 79.0,
             "horizon": "중기",
-            "reason": "연관 대장주 Coherent Corp. 최근 5일 +23% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.67(시차 추종관계 약함)",
+            "reason": "연관 대장주 Coherent Corp. 최근 5일 +32% 급등, 본 종목은 +9%에 그쳐 갭 존재 — 동시점 상관 0.67(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1213,15 +1309,6 @@
             "available": true
           },
           {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 54.0,
-            "horizon": "단기",
-            "reason": "RSI 53, MACD 골든크로스 발생, 볼린저밴드 위치 66%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
             "key": "undervalued",
             "label": "저평가 우량주",
             "score": 80.2,
@@ -1229,55 +1316,13 @@
             "reason": "업종 평균 PER 103.9·PBR 15.6 대비 PER 39.0·PBR 2.4로 74% 저평가, ROE 8%·영업이익률 21%로 수익성 양호",
             "risk": "보통",
             "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "LITE",
-        "name": "Lumentum",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 580.35,
-        "overall_score": 82.5,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +178% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 82.6,
-            "horizon": "중기",
-            "reason": "연관 대장주 Coherent Corp. 최근 5일 +23% 급등, 본 종목은 +7%에 그쳐 갭 존재 — 동시점 상관 0.84(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 62.5,
+            "score": 48.6,
             "horizon": "단기",
-            "reason": "RSI 46, 볼린저밴드 위치 59%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 49.7,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.8%p 변화, 직전 실적 컨센서스 +6.9% 상회 (발표 56일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "reason": "RSI 53, 볼린저밴드 위치 63%(하단 지지)",
             "risk": "보통",
             "available": true
           }
@@ -1288,20 +1333,20 @@
         "name": "Teradyne",
         "market": "US",
         "currency": "USD",
-        "current_price": 248.67,
-        "overall_score": 82.0,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
+        "current_price": 244.34,
+        "overall_score": 82.5,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
         "risk_level": "높음",
         "pick_type": "longtail",
         "reasons": [
           {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +44% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 25.0,
+            "horizon": "단기",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 0.3배 급증, 섹터 강도 상위 38%",
             "risk": "보통",
             "available": true
           },
@@ -1310,7 +1355,7 @@
             "label": "간접 수혜주(리드-래그)",
             "score": 80.4,
             "horizon": "중기",
-            "reason": "연관 대장주 Coherent Corp. 최근 5일 +23% 급등, 본 종목은 +6%에 그쳐 갭 존재 — 동시점 상관 0.73(시차 추종관계 약함)",
+            "reason": "연관 대장주 Coherent Corp. 최근 5일 +32% 급등, 본 종목은 +15%에 그쳐 갭 존재 — 동시점 상관 0.73(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1326,9 +1371,18 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 60.8,
+            "score": 62.1,
             "horizon": "단기",
-            "reason": "RSI 47, 볼린저밴드 위치 67%(하단 지지)",
+            "reason": "RSI 46, 볼린저밴드 위치 64%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 94.8,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +37% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1352,7 +1406,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-02T04:18:16.742383+00:00"
+      "as_of": "2026-12-02T16:44:23.379496+00:00"
     }
   }
 }

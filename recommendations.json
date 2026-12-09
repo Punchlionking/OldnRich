@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:27:53.983992+00:00",
+  "generated_at": "2026-12-09T05:37:16.603363+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -855,99 +855,12 @@
     ],
     "US": [
       {
-        "ticker": "WST",
-        "name": "West Pharmaceutical Services",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 367.58,
-        "overall_score": 77.4,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +49% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 98.1,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 51.4·PBR 32.6 대비 PER 41.2·PBR 6.2로 50% 저평가, ROE 21%·영업이익률 23%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 52.3,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 -0.2%p 변화, 직전 실적 컨센서스 +20.2% 상회 (발표 59일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 65.5,
-            "horizon": "중기",
-            "reason": "연관 대장주 Biogen 최근 5일 +19% 급등, 본 종목은 -1%에 그쳐 갭 존재 — 동시점 상관 0.24(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 80.6,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.06 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "roic",
-            "label": "자본효율(ROIC)",
-            "score": 58.5,
-            "horizon": "장기",
-            "reason": "ROIC 12.8% vs WACC 9.0% → 스프레드 +3.8%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 66.7,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 49.5,
-            "horizon": "단기",
-            "reason": "RSI 38(과매도 반등), 볼린저밴드 위치 23%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
         "ticker": "BMY",
         "name": "Bristol Myers Squibb",
         "market": "US",
         "currency": "USD",
-        "current_price": 64.32,
-        "overall_score": 74.7,
+        "current_price": 62.08,
+        "overall_score": 73.9,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -959,7 +872,7 @@
             "label": "테마 급부상",
             "score": 37.0,
             "horizon": "단기",
-            "reason": "'Health Care' 테마 거래량이 평소 대비 0.5배 급증, 섹터 강도 상위 8%",
+            "reason": "'Health Care' 테마 거래량이 평소 대비 0.9배 급증, 섹터 강도 상위 8%",
             "risk": "보통",
             "available": true
           },
@@ -982,15 +895,6 @@
             "available": true
           },
           {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 68.6,
-            "horizon": "중기",
-            "reason": "연관 대장주 Biogen 최근 5일 +19% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.40(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
             "key": "fcf_yield",
             "label": "FCF 수익률",
             "score": 100.0,
@@ -1009,6 +913,15 @@
             "available": true
           },
           {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 66.3,
+            "horizon": "중기",
+            "reason": "연관 대장주 Biogen 최근 5일 +17% 급등, 본 종목은 +1%에 그쳐 갭 존재 — 동시점 상관 0.39(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
             "score": 51.1,
@@ -1020,9 +933,18 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 60.5,
+            "score": 65.4,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +20% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +23% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 45.1,
+            "horizon": "단기",
+            "reason": "RSI 50, 볼린저밴드 위치 52%(하단 지지)",
             "risk": "보통",
             "available": true
           }
@@ -1033,8 +955,8 @@
         "name": "Viatris",
         "market": "US",
         "currency": "USD",
-        "current_price": 20.56,
-        "overall_score": 73.4,
+        "current_price": 20.21,
+        "overall_score": 73.9,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1046,7 +968,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +80% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +78% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1071,21 +993,99 @@
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 61.5,
+            "score": 59.1,
             "horizon": "중기",
-            "reason": "연관 대장주 Biogen 최근 5일 +19% 급등, 본 종목은 +6%에 그쳐 갭 존재 — 동시점 상관 0.22(시차 추종관계 약함)",
+            "reason": "연관 대장주 Biogen 최근 5일 +17% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.22(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           }
         ]
       },
       {
-        "ticker": "VRTX",
-        "name": "Vertex Pharmaceuticals",
+        "ticker": "WST",
+        "name": "West Pharmaceutical Services",
         "market": "US",
         "currency": "USD",
-        "current_price": 541.99,
+        "current_price": 359.82,
         "overall_score": 69.7,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 100.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +50% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 98.1,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 51.4·PBR 32.6 대비 PER 41.2·PBR 6.2로 50% 저평가, ROE 21%·영업이익률 23%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 52.3,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 -0.2%p 변화, 직전 실적 컨센서스 +20.2% 상회 (발표 59일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 80.6,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.06 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 63.1,
+            "horizon": "중기",
+            "reason": "연관 대장주 Biogen 최근 5일 +17% 급등, 본 종목은 -3%에 그쳐 갭 존재 — 동시점 상관 0.23(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "roic",
+            "label": "자본효율(ROIC)",
+            "score": 58.5,
+            "horizon": "장기",
+            "reason": "ROIC 12.8% vs WACC 9.0% → 스프레드 +3.8%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 66.7,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "PFE",
+        "name": "Pfizer",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 28.73,
+        "overall_score": 67.7,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1097,43 +1097,79 @@
             "label": "테마 급부상",
             "score": 37.0,
             "horizon": "단기",
-            "reason": "'Health Care' 테마 거래량이 평소 대비 0.5배 급증, 섹터 강도 상위 8%",
+            "reason": "'Health Care' 테마 거래량이 평소 대비 0.9배 급증, 섹터 강도 상위 8%",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 96.8,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 51.4·PBR 32.6 대비 PER 32.9·PBR 6.2로 59% 저평가, ROE 20%·영업이익률 33%로 수익성 양호",
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
             "risk": "보통",
             "available": true
           },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 68.7,
+            "score": 65.9,
             "horizon": "중기",
-            "reason": "연관 대장주 Biogen 최근 5일 +19% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.40(시차 추종관계 약함)",
+            "reason": "연관 대장주 Biogen 최근 5일 +17% 급등, 본 종목은 +2%에 그쳐 갭 존재 — 동시점 상관 0.37(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 55.3,
-            "horizon": "단기",
-            "reason": "RSI 52, MACD 골든크로스 발생, 볼린저밴드 위치 57%(하단 지지)",
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 66.7,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 42.5,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 -1.1%p 변화, 직전 실적 컨센서스 +17.6% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 67.5,
+            "score": 52.1,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +24% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +16% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 41.3,
+            "horizon": "단기",
+            "reason": "RSI 50, 볼린저밴드 위치 60%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 60.3,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 51.4·PBR 32.6 대비 PER 40.4·PBR 1.6로 58% 저평가, ROE 5%·영업이익률 7%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 59.5,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.02 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
             "risk": "보통",
             "available": true
           }
@@ -1144,8 +1180,8 @@
         "name": "U.S. Bancorp",
         "market": "US",
         "currency": "USD",
-        "current_price": 55.9,
-        "overall_score": 65.3,
+        "current_price": 56.01,
+        "overall_score": 67.6,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -1155,9 +1191,9 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 70.6,
+            "score": 69.6,
             "horizon": "단기",
-            "reason": "RSI 36(과매도 반등), 볼린저밴드 위치 11%(하단 지지)",
+            "reason": "RSI 37(과매도 반등), 볼린저밴드 위치 12%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1182,9 +1218,9 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 51.3,
+            "score": 50.6,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +16% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +15% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1204,8 +1240,8 @@
         "name": "Humana",
         "market": "US",
         "currency": "USD",
-        "current_price": 422.06,
-        "overall_score": 75.6,
+        "current_price": 421.05,
+        "overall_score": 74.2,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1217,14 +1253,14 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +69% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +73% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
-            "score": 90.9,
+            "score": 88.0,
             "horizon": "중기",
             "reason": "애널리스트 강세 비중 +9.4%p 변화, 직전 실적 컨센서스 +30.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
@@ -1233,18 +1269,18 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 55.7,
+            "score": 56.2,
             "horizon": "단기",
-            "reason": "RSI 52, 볼린저밴드 위치 52%(하단 지지)",
+            "reason": "RSI 51, 볼린저밴드 위치 51%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 63.3,
+            "score": 60.6,
             "horizon": "중기",
-            "reason": "연관 대장주 Biogen 최근 5일 +19% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.13(시차 추종관계 약함)",
+            "reason": "연관 대장주 Biogen 최근 5일 +17% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.13(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1278,12 +1314,72 @@
         ]
       },
       {
+        "ticker": "SKYD",
+        "name": "Skydance",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 6.52,
+        "overall_score": 74.1,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 38.6,
+            "horizon": "단기",
+            "reason": "'Communication Services' 테마 거래량이 평소 대비 1.1배 급증, 섹터 강도 상위 12%",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 77.3,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +3.3%p 변화, 직전 실적 컨센서스 +953.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 68.6,
+            "horizon": "중기",
+            "reason": "연관 대장주 Charter Communications 최근 5일 +21% 급등, 본 종목은 -1%에 그쳐 갭 존재 — 동시점 상관 0.24(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 60.7,
+            "horizon": "단기",
+            "reason": "RSI 38(과매도 반등), 볼린저밴드 위치 38%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
         "ticker": "AMGN",
         "name": "Amgen",
         "market": "US",
         "currency": "USD",
-        "current_price": 482.07,
-        "overall_score": 75.1,
+        "current_price": 481.12,
+        "overall_score": 72.8,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1295,16 +1391,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +43% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 69.9,
-            "horizon": "중기",
-            "reason": "연관 대장주 Biogen 최근 5일 +19% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.44(시차 추종관계 약함)",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +47% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1327,6 +1414,15 @@
             "available": true
           },
           {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 65.8,
+            "horizon": "중기",
+            "reason": "연관 대장주 Biogen 최근 5일 +17% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.44(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
             "key": "roic",
             "label": "자본효율(ROIC)",
             "score": 46.8,
@@ -1338,9 +1434,9 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 45.2,
+            "score": 45.7,
             "horizon": "단기",
-            "reason": "RSI 61, 볼린저밴드 위치 79%(하단 지지)",
+            "reason": "RSI 61, 볼린저밴드 위치 78%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1363,84 +1459,6 @@
             "available": true
           }
         ]
-      },
-      {
-        "ticker": "ILMN",
-        "name": "Illumina",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 216.74,
-        "overall_score": 74.8,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +67% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 68.9,
-            "horizon": "중기",
-            "reason": "연관 대장주 F5 최근 5일 +23% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.18(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 89.6,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 70.4·PBR 9.9 대비 PER 36.2·PBR 7.5로 36% 저평가, ROE 31%·영업이익률 21%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 83.3,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 7개 항목 환산)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 58.9,
-            "horizon": "단기",
-            "reason": "RSI 49, 볼린저밴드 위치 84%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "roic",
-            "label": "자본효율(ROIC)",
-            "score": 57.3,
-            "horizon": "장기",
-            "reason": "ROIC 12.6% vs WACC 9.0% → 스프레드 +3.6%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 67.2,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.03 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          }
-        ]
       }
     ]
   },
@@ -1451,7 +1469,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-08T19:27:53.983992+00:00"
+      "as_of": "2026-12-09T05:37:16.603363+00:00"
     }
   }
 }

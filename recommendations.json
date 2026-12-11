@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:59:14.115390+00:00",
+  "generated_at": "2026-12-11T10:52:31.535465+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -911,7 +911,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 32.34,
-        "overall_score": 75.0,
+        "overall_score": 74.2,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1053,12 +1053,72 @@
         ]
       },
       {
+        "ticker": "FOX",
+        "name": "Fox Corporation (Class B)",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 63.46,
+        "overall_score": 67.5,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 39.7,
+            "horizon": "단기",
+            "reason": "'Communication Services' 테마 거래량이 평소 대비 1.0배 급증, 섹터 강도 상위 2%",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 86.0,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +4.7%p 변화, 직전 실적 컨센서스 +18.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 67.6,
+            "horizon": "중기",
+            "reason": "연관 대장주 Roblox 최근 5일 +22% 급등, 본 종목은 +6%에 그쳐 갭 존재 — 동시점 상관 0.15(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 93.5,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 36.8·PBR 16.8 대비 PER 19.1·PBR 1.8로 69% 저평가, ROE 18%·영업이익률 22%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
         "ticker": "TFC",
         "name": "Truist Financial",
         "market": "US",
         "currency": "USD",
         "current_price": 42.93,
-        "overall_score": 67.7,
+        "overall_score": 66.8,
         "target_horizon": "중기",
         "primary_criterion": "est_revision",
         "primary_label": "추정치 상향·서프라이즈",
@@ -1107,66 +1167,6 @@
             "score": 58.6,
             "horizon": "단기",
             "reason": "RSI 26(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "FOX",
-        "name": "Fox Corporation (Class B)",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 63.46,
-        "overall_score": 67.5,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 39.6,
-            "horizon": "단기",
-            "reason": "'Communication Services' 테마 거래량이 평소 대비 1.0배 급증, 섹터 강도 상위 2%",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 86.0,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +4.7%p 변화, 직전 실적 컨센서스 +18.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 67.6,
-            "horizon": "중기",
-            "reason": "연관 대장주 Roblox 최근 5일 +22% 급등, 본 종목은 +6%에 그쳐 갭 존재 — 동시점 상관 0.15(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 93.5,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 36.9·PBR 16.8 대비 PER 19.1·PBR 1.8로 69% 저평가, ROE 18%·영업이익률 22%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1244,7 +1244,7 @@
             "label": "저평가 우량주",
             "score": 87.2,
             "horizon": "장기",
-            "reason": "업종 평균 PER 28.7·PBR 9.6 대비 PER 21.3·PBR 5.7로 33% 저평가, ROE 31%·영업이익률 26%로 수익성 양호",
+            "reason": "업종 평균 PER 28.6·PBR 9.6 대비 PER 21.3·PBR 5.7로 33% 저평가, ROE 31%·영업이익률 26%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1275,7 +1275,7 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 39.6,
+            "score": 39.7,
             "horizon": "단기",
             "reason": "'Communication Services' 테마 거래량이 평소 대비 1.0배 급증, 섹터 강도 상위 2%",
             "risk": "보통",
@@ -1295,7 +1295,7 @@
             "label": "저평가 우량주",
             "score": 95.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 36.9·PBR 16.8 대비 PER 13.6·PBR 3.6로 71% 저평가, ROE 19%·영업이익률 37%로 수익성 양호",
+            "reason": "업종 평균 PER 36.8·PBR 16.8 대비 PER 14.0·PBR 3.6로 70% 저평가, ROE 19%·영업이익률 37%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1334,7 +1334,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 76.08,
-        "overall_score": 70.9,
+        "overall_score": 70.6,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1424,7 +1424,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-10T23:59:14.115390+00:00"
+      "as_of": "2026-12-11T10:52:31.535465+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:52:31.535465+00:00",
+  "generated_at": "2026-12-12T00:24:10.128616+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -855,63 +855,12 @@
     ],
     "US": [
       {
-        "ticker": "VTRS",
-        "name": "Viatris",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 19.31,
-        "overall_score": 81.6,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +80% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 74.4,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +3.3%p 변화, 직전 실적 컨센서스 +9.3% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 68.5,
-            "horizon": "단기",
-            "reason": "RSI 44, 볼린저밴드 위치 4%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
         "ticker": "BEN",
         "name": "Franklin Resources",
         "market": "US",
         "currency": "USD",
-        "current_price": 32.34,
-        "overall_score": 74.2,
+        "current_price": 31.72,
+        "overall_score": 77.8,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -937,6 +886,15 @@
             "available": true
           },
           {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 74.1,
+            "horizon": "단기",
+            "reason": "RSI 38(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
             "key": "insider",
             "label": "내부자 군집매수",
             "score": 55.0,
@@ -946,11 +904,11 @@
             "available": true
           },
           {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 69.6,
-            "horizon": "단기",
-            "reason": "RSI 41, 볼린저밴드 위치 5%(하단 지지)",
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 49.1,
+            "horizon": "중기",
+            "reason": "연관 대장주 Coinbase 최근 5일 +7% 급등, 본 종목은 -7%에 그쳐 갭 존재 — 동시점 상관 0.36(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -966,42 +924,102 @@
         ]
       },
       {
-        "ticker": "BMY",
-        "name": "Bristol Myers Squibb",
+        "ticker": "VTRS",
+        "name": "Viatris",
         "market": "US",
         "currency": "USD",
-        "current_price": 61.0,
-        "overall_score": 70.7,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
+        "current_price": 19.2,
+        "overall_score": 76.6,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
         "risk_level": "보통",
         "pick_type": "core",
         "reasons": [
           {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 37.0,
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 100.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +81% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 71.3,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +3.3%p 변화, 직전 실적 컨센서스 +9.3% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 69.1,
             "horizon": "단기",
-            "reason": "'Health Care' 테마 거래량이 평소 대비 0.9배 급증, 섹터 강도 상위 8%",
+            "reason": "RSI 43, 볼린저밴드 위치 4%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 51.4·PBR 32.6 대비 PER 14.3·PBR 5.9로 77% 저평가, ROE 44%·영업이익률 24%로 수익성 양호",
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 9/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 42.8,
+            "horizon": "중기",
+            "reason": "연관 대장주 Dexcom 최근 5일 +7% 급등, 본 종목은 -6%에 그쳐 갭 존재 — 동시점 상관 0.12(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "TFC",
+        "name": "Truist Financial",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 42.15,
+        "overall_score": 72.4,
+        "target_horizon": "단기",
+        "primary_criterion": "quant",
+        "primary_label": "퀀트·차트 신호",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 62.9,
+            "horizon": "단기",
+            "reason": "RSI 24(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 56.6,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +3.7%p 변화, 직전 실적 컨센서스 +3.7% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
             "available": true
           },
@@ -1010,43 +1028,94 @@
             "label": "FCF 수익률",
             "score": 100.0,
             "horizon": "장기",
-            "reason": "FCF 수익률 9.8% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
+            "reason": "FCF 수익률 9.5% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 80.9,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 10.0·PBR 1.0로 64% 저평가, ROE 8%·영업이익률 29%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 46.6,
+            "horizon": "중기",
+            "reason": "연관 대장주 Coinbase 최근 5일 +7% 급등, 본 종목은 -9%에 그쳐 갭 존재 — 동시점 상관 0.12(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "RF",
+        "name": "Regions Financial Corporation",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 24.4,
+        "overall_score": 68.6,
+        "target_horizon": "단기",
+        "primary_criterion": "quant",
+        "primary_label": "퀀트·차트 신호",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 69.5,
+            "horizon": "단기",
+            "reason": "RSI 23(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 100.0,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 9/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 5개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 86.4,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 9.6·PBR 1.2로 62% 저평가, ROE 12%·영업이익률 39%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 45.8,
+            "horizon": "중기",
+            "reason": "연관 대장주 Coinbase 최근 5일 +7% 급등, 본 종목은 -8%에 그쳐 갭 존재 — 동시점 상관 0.14(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "accruals",
             "label": "발생액 품질",
-            "score": 89.4,
+            "score": 50.1,
             "horizon": "장기",
-            "reason": "발생액 비율 -0.08 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 48.7,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +17.0% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 65.3,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +23% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 51.2,
-            "horizon": "단기",
-            "reason": "RSI 46, 볼린저밴드 위치 38%(하단 지지)",
+            "reason": "발생액 비율 -0.00 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
             "risk": "보통",
             "available": true
           }
@@ -1057,8 +1126,8 @@
         "name": "Fox Corporation (Class B)",
         "market": "US",
         "currency": "USD",
-        "current_price": 63.46,
-        "overall_score": 67.5,
+        "current_price": 63.19,
+        "overall_score": 67.6,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1068,9 +1137,9 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 39.7,
+            "score": 41.4,
             "horizon": "단기",
-            "reason": "'Communication Services' 테마 거래량이 평소 대비 1.0배 급증, 섹터 강도 상위 2%",
+            "reason": "'Communication Services' 테마 거래량이 평소 대비 1.1배 급증, 섹터 강도 상위 2%",
             "risk": "보통",
             "available": true
           },
@@ -1086,9 +1155,9 @@
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 67.6,
+            "score": 64.6,
             "horizon": "중기",
-            "reason": "연관 대장주 Roblox 최근 5일 +22% 급등, 본 종목은 +6%에 그쳐 갭 존재 — 동시점 상관 0.15(시차 추종관계 약함)",
+            "reason": "연관 대장주 Roblox 최근 5일 +20% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.15(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1113,72 +1182,12 @@
         ]
       },
       {
-        "ticker": "TFC",
-        "name": "Truist Financial",
+        "ticker": "TRV",
+        "name": "Travelers Companies (The)",
         "market": "US",
         "currency": "USD",
-        "current_price": 42.93,
-        "overall_score": 66.8,
-        "target_horizon": "중기",
-        "primary_criterion": "est_revision",
-        "primary_label": "추정치 상향·서프라이즈",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 57.8,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +3.7%p 변화, 직전 실적 컨센서스 +3.7% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fcf_yield",
-            "label": "FCF 수익률",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "FCF 수익률 9.5% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 80.9,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 10.0·PBR 1.0로 64% 저평가, ROE 8%·영업이익률 29%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 58.6,
-            "horizon": "단기",
-            "reason": "RSI 26(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "URI",
-        "name": "United Rentals",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 1048.82,
-        "overall_score": 71.4,
+        "current_price": 379.68,
+        "overall_score": 72.1,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1188,165 +1197,9 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 85.0,
+            "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +33% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 74.2,
-            "horizon": "단기",
-            "reason": "RSI 44, 볼린저밴드 위치 30%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 95.1,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.09 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 55.8,
-            "horizon": "중기",
-            "reason": "연관 대장주 Copart 최근 5일 +15% 급등, 본 종목은 -10%에 그쳐 갭 존재 — 동시점 상관 0.04(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 50.6,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +10.6% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 87.2,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 28.6·PBR 9.6 대비 PER 21.3·PBR 5.7로 33% 저평가, ROE 31%·영업이익률 26%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "roic",
-            "label": "자본효율(ROIC)",
-            "score": 53.7,
-            "horizon": "장기",
-            "reason": "ROIC 12.1% vs WACC 9.0% → 스프레드 +3.1%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "NTES",
-        "name": "NetEase",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 106.95,
-        "overall_score": 71.2,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 39.7,
-            "horizon": "단기",
-            "reason": "'Communication Services' 테마 거래량이 평소 대비 1.0배 급증, 섹터 강도 상위 2%",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 67.8,
-            "horizon": "중기",
-            "reason": "연관 대장주 Roblox 최근 5일 +22% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.17(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 95.9,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 36.8·PBR 16.8 대비 PER 14.0·PBR 3.6로 70% 저평가, ROE 19%·영업이익률 37%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 41.3,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 -0.3%p 변화, 직전 실적 컨센서스 +13.0% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 56.8,
-            "horizon": "단기",
-            "reason": "RSI 43, 볼린저밴드 위치 45%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "DXCM",
-        "name": "Dexcom",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 76.08,
-        "overall_score": 70.6,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 37.0,
-            "horizon": "단기",
-            "reason": "'Health Care' 테마 거래량이 평소 대비 0.9배 급증, 섹터 강도 상위 8%",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +40% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1355,16 +1208,16 @@
             "label": "저평가 우량주",
             "score": 100.0,
             "horizon": "장기",
-            "reason": "업종 평균 PER 51.4·PBR 32.6 대비 PER 28.7·PBR 9.4로 58% 저평가, ROE 36%·영업이익률 24%로 수익성 양호",
+            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 10.0·PBR 2.0로 54% 저평가, ROE 26%·영업이익률 22%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 97.7,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.10 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 64.5,
+            "horizon": "단기",
+            "reason": "RSI 35(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1373,43 +1226,181 @@
             "label": "퀄리티(F-Score)",
             "score": 83.3,
             "horizon": "장기",
-            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 6개 항목 환산)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "roic",
-            "label": "자본효율(ROIC)",
-            "score": 87.7,
-            "horizon": "장기",
-            "reason": "ROIC 17.2% vs WACC 9.0% → 스프레드 +8.2%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 51.9,
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 47.3,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +16% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +22.5% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 41.0,
+            "horizon": "중기",
+            "reason": "연관 대장주 Coinbase 최근 5일 +7% 급등, 본 종목은 -7%에 그쳐 갭 존재 — 동시점 상관 0.00(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 65.0,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.03 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "SBUX",
+        "name": "Starbucks",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 102.76,
+        "overall_score": 70.7,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 40.0,
+            "horizon": "단기",
+            "reason": "'Consumer Discretionary' 테마 거래량이 평소 대비 1.1배 급증, 섹터 강도 상위 12%",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 53.2,
+            "score": 63.6,
             "horizon": "단기",
-            "reason": "RSI 42, 볼린저밴드 위치 22%(하단 지지)",
+            "reason": "RSI 39(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "fcf_yield",
-            "label": "FCF 수익률",
-            "score": 41.8,
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 77.5,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +29% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 46.3,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +9.5% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 51.3,
+            "horizon": "중기",
+            "reason": "연관 대장주 XPeng 최근 5일 +10% 급등, 본 종목은 -6%에 그쳐 갭 존재 — 동시점 상관 0.11(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 43.9,
             "horizon": "장기",
-            "reason": "FCF 수익률 3.3% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
+            "reason": "업종 평균 PER 33.8·PBR 19.7 대비 PER 47.6·PBR 64.1로 0% 저평가, ROE 116%·영업이익률 11%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "W",
+        "name": "Wayfair",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 91.71,
+        "overall_score": 70.2,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 40.0,
+            "horizon": "단기",
+            "reason": "'Consumer Discretionary' 테마 거래량이 평소 대비 1.1배 급증, 섹터 강도 상위 12%",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 100.0,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.25 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 54.0,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +16.0% 상회 (발표 59일 경과, 표류 유효구간) — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 61.9,
+            "horizon": "단기",
+            "reason": "RSI 36(과매도 반등), 볼린저밴드 위치 17%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 66.7,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 51.8,
+            "horizon": "중기",
+            "reason": "연관 대장주 XPeng 최근 5일 +10% 급등, 본 종목은 -7%에 그쳐 갭 존재 — 동시점 상관 0.14(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 55.2,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +18% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           }
@@ -1424,7 +1415,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-11T10:52:31.535465+00:00"
+      "as_of": "2026-12-12T00:24:10.128616+00:00"
     }
   }
 }

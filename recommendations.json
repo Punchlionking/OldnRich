@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:59:51.642899+00:00",
+  "generated_at": "2026-12-13T09:03:40.002193+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -920,7 +920,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 31.72,
-        "overall_score": 76.0,
+        "overall_score": 75.4,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -975,9 +975,9 @@
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 68.4,
+            "score": 67.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 16.0·PBR 1.4로 44% 저평가, ROE 9%·영업이익률 12%로 수익성 양호",
+            "reason": "업종 평균 PER 18.9·PBR 4.9 대비 PER 16.0·PBR 1.4로 44% 저평가, ROE 9%·영업이익률 12%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -989,7 +989,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 42.15,
-        "overall_score": 72.4,
+        "overall_score": 71.9,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -1037,7 +1037,7 @@
             "label": "저평가 우량주",
             "score": 80.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 10.0·PBR 1.0로 64% 저평가, ROE 8%·영업이익률 29%로 수익성 양호",
+            "reason": "업종 평균 PER 18.9·PBR 4.9 대비 PER 10.0·PBR 1.0로 64% 저평가, ROE 8%·영업이익률 29%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1058,7 +1058,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 24.4,
-        "overall_score": 68.7,
+        "overall_score": 68.3,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -1097,7 +1097,7 @@
             "label": "저평가 우량주",
             "score": 86.4,
             "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 9.6·PBR 1.2로 62% 저평가, ROE 12%·영업이익률 39%로 수익성 양호",
+            "reason": "업종 평균 PER 18.9·PBR 4.9 대비 PER 9.6·PBR 1.2로 62% 저평가, ROE 12%·영업이익률 39%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1127,7 +1127,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 52.49,
-        "overall_score": 67.0,
+        "overall_score": 66.4,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1137,9 +1137,9 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 36.8,
+            "score": 33.0,
             "horizon": "단기",
-            "reason": "'Financials' 테마 거래량이 평소 대비 1.4배 급증, 섹터 강도 상위 52%",
+            "reason": "'Financials' 테마 거래량이 평소 대비 1.3배 급증, 섹터 강도 상위 52%",
             "risk": "보통",
             "available": true
           },
@@ -1157,7 +1157,7 @@
             "label": "저평가 우량주",
             "score": 86.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 10.4·PBR 1.3로 60% 저평가, ROE 13%·영업이익률 25%로 수익성 양호",
+            "reason": "업종 평균 PER 18.9·PBR 4.9 대비 PER 10.4·PBR 1.3로 60% 저평가, ROE 13%·영업이익률 25%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1205,7 +1205,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 379.68,
-        "overall_score": 72.2,
+        "overall_score": 71.7,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1226,7 +1226,7 @@
             "label": "저평가 우량주",
             "score": 100.0,
             "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 5.0 대비 PER 10.0·PBR 2.0로 54% 저평가, ROE 26%·영업이익률 22%로 수익성 양호",
+            "reason": "업종 평균 PER 18.9·PBR 4.9 대비 PER 10.0·PBR 2.0로 54% 저평가, ROE 26%·영업이익률 22%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1272,6 +1272,84 @@
             "score": 65.0,
             "horizon": "장기",
             "reason": "발생액 비율 -0.03 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "APA",
+        "name": "APA Corporation",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 39.98,
+        "overall_score": 70.7,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 100.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +80% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 100.0,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 15.2·PBR 3.1 대비 PER 6.2·PBR 1.4로 57% 저평가, ROE 32%·영업이익률 43%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 100.0,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.18 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fcf_yield",
+            "label": "FCF 수익률",
+            "score": 100.0,
+            "horizon": "장기",
+            "reason": "FCF 수익률 29.7% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 46.8,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +23.8% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 50.0,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 6/9 (수익성·재무건전성·영업효율 종합) — 보통 (평가 6개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 46.4,
+            "horizon": "단기",
+            "reason": "RSI 31(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
             "risk": "보통",
             "available": true
           }
@@ -1340,85 +1418,7 @@
             "label": "저평가 우량주",
             "score": 43.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 33.8·PBR 19.7 대비 PER 47.6·PBR 64.1로 0% 저평가, ROE 116%·영업이익률 11%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "APA",
-        "name": "APA Corporation",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 39.98,
-        "overall_score": 70.0,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +80% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 15.3·PBR 3.1 대비 PER 7.0·PBR 1.4로 54% 저평가, ROE 32%·영업이익률 43%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.18 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fcf_yield",
-            "label": "FCF 수익률",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "FCF 수익률 29.7% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 49.7,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +23.8% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 50.0,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 6/9 (수익성·재무건전성·영업효율 종합) — 보통 (평가 6개 항목 환산)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 46.4,
-            "horizon": "단기",
-            "reason": "RSI 31(과매도 반등), 볼린저밴드 위치 0%(하단 지지)",
+            "reason": "업종 평균 PER 34.0·PBR 19.5 대비 PER 47.6·PBR 64.1로 0% 저평가, ROE 116%·영업이익률 11%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1433,7 +1433,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-12T10:59:51.642899+00:00"
+      "as_of": "2026-12-13T09:03:40.002193+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:54:13.907707+00:00",
+  "generated_at": "2026-12-16T09:29:06.459070+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -929,7 +929,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 1271.57,
-        "overall_score": 70.6,
+        "overall_score": 70.5,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -975,9 +975,9 @@
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 87.5,
+            "score": 86.8,
             "horizon": "장기",
-            "reason": "업종 평균 PER 110.1·PBR 15.5 대비 PER 44.0·PBR 14.5로 33% 저평가, ROE 42%·영업이익률 35%로 수익성 양호",
+            "reason": "업종 평균 PER 105.1·PBR 15.5 대비 PER 44.0·PBR 14.5로 32% 저평가, ROE 42%·영업이익률 35%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1015,20 +1015,20 @@
             "available": true
           },
           {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 72.1,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +26% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
             "score": 46.3,
             "horizon": "중기",
             "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +9.5% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 72.1,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +26% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1046,7 +1046,7 @@
             "label": "저평가 우량주",
             "score": 43.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 34.0·PBR 19.5 대비 PER 47.6·PBR 64.1로 0% 저평가, ROE 116%·영업이익률 11%로 수익성 양호",
+            "reason": "업종 평균 PER 33.0·PBR 19.5 대비 PER 47.6·PBR 64.1로 0% 저평가, ROE 116%·영업이익률 11%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1058,7 +1058,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 54.87,
-        "overall_score": 67.4,
+        "overall_score": 67.5,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1088,7 +1088,7 @@
             "label": "저평가 우량주",
             "score": 100.0,
             "horizon": "장기",
-            "reason": "업종 평균 PER 50.2·PBR 33.0 대비 PER 13.2·PBR 5.9로 78% 저평가, ROE 44%·영업이익률 24%로 수익성 양호",
+            "reason": "업종 평균 PER 50.0·PBR 33.0 대비 PER 13.2·PBR 5.9로 78% 저평가, ROE 44%·영업이익률 24%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1211,7 +1211,7 @@
             "label": "저평가 우량주",
             "score": 80.9,
             "horizon": "장기",
-            "reason": "업종 평균 PER 18.9·PBR 4.9 대비 PER 10.0·PBR 1.0로 64% 저평가, ROE 8%·영업이익률 29%로 수익성 양호",
+            "reason": "업종 평균 PER 18.8·PBR 4.9 대비 PER 10.0·PBR 1.0로 64% 저평가, ROE 8%·영업이익률 29%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1232,7 +1232,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 51.86,
-        "overall_score": 78.2,
+        "overall_score": 78.1,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1260,7 +1260,7 @@
           {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
-            "score": 67.5,
+            "score": 64.1,
             "horizon": "중기",
             "reason": "애널리스트 강세 비중 +2.4%p 변화, 직전 실적 컨센서스 +28.6% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
@@ -1310,7 +1310,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 102.77,
-        "overall_score": 76.6,
+        "overall_score": 76.7,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1367,7 +1367,7 @@
             "label": "저평가 우량주",
             "score": 80.2,
             "horizon": "장기",
-            "reason": "업종 평균 PER 110.1·PBR 15.5 대비 PER 41.1·PBR 2.4로 74% 저평가, ROE 8%·영업이익률 21%로 수익성 양호",
+            "reason": "업종 평균 PER 105.1·PBR 15.5 대비 PER 41.1·PBR 2.4로 73% 저평가, ROE 8%·영업이익률 21%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1400,7 +1400,7 @@
             "label": "저평가 우량주",
             "score": 100.0,
             "horizon": "장기",
-            "reason": "업종 평균 PER 110.1·PBR 15.5 대비 PER 24.4·PBR 10.8로 54% 저평가, ROE 42%·영업이익률 32%로 수익성 양호",
+            "reason": "업종 평균 PER 105.1·PBR 15.5 대비 PER 24.4·PBR 10.8로 53% 저평가, ROE 42%·영업이익률 32%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1442,7 +1442,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-16T02:54:13.907707+00:00"
+      "as_of": "2026-12-16T09:29:06.459070+00:00"
     }
   }
 }

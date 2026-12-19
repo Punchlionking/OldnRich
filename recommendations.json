@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:22:56.594944+00:00",
+  "generated_at": "2026-12-19T23:50:16.254285+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -924,9 +924,9 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 50.9,
+            "score": 51.2,
             "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.5배 급증, 섹터 강도 상위 28%",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.6배 급증, 섹터 강도 상위 28%",
             "risk": "보통",
             "available": true
           },
@@ -951,11 +951,11 @@
         ]
       },
       {
-        "ticker": "TSM",
-        "name": "TSMC",
+        "ticker": "GILD",
+        "name": "Gilead Sciences",
         "market": "US",
         "currency": "USD",
-        "current_price": 355.06,
+        "current_price": 156.56,
         "overall_score": 69.4,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
@@ -966,54 +966,81 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 71.0,
+            "score": 91.9,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +25% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 32명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 79.3,
-            "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +34% 급등, 본 종목은 +7%에 그쳐 갭 존재 — 동시점 상관 0.68(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 104.7·PBR 15.5 대비 PER 20.6·PBR 7.3로 67% 저평가, ROE 41%·영업이익률 58%로 수익성 양호",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +36% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 58.6,
+            "score": 58.7,
             "horizon": "단기",
-            "reason": "RSI 49, 볼린저밴드 위치 61%(하단 지지)",
+            "reason": "RSI 35(과매도 반등), 볼린저밴드 위치 12%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 48.9,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +0.5%p 변화, 직전 실적 컨센서스 +14.3% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 83.3,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 7개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "rumor",
+            "label": "호재 모멘텀",
+            "score": 40.9,
+            "horizon": "단기",
+            "reason": "거래량 20일 평균 대비 2.5배, 최근 5일 -6%, 뉴스량 6.2배·감성 급등 — 검증되지 않은 단기 모멘텀(고위험)",
+            "risk": "높음",
+            "available": true
+          },
+          {
+            "key": "roic",
+            "label": "자본효율(ROIC)",
+            "score": 85.1,
+            "horizon": "장기",
+            "reason": "ROIC 16.8% vs WACC 9.0% → 스프레드 +7.8%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
             "risk": "보통",
             "available": true
           },
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 50.9,
+            "score": 50.5,
             "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.5배 급증, 섹터 강도 상위 28%",
+            "reason": "'Health Care' 테마 거래량이 평소 대비 2.1배 급증, 섹터 강도 상위 82%",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 41.0,
+            "horizon": "중기",
+            "reason": "연관 대장주 Revvity 최근 5일 +7% 급등, 본 종목은 -6%에 그쳐 갭 존재 — 동시점 상관 0.06(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 62.8,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.03 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
             "risk": "보통",
             "available": true
           }
@@ -1025,7 +1052,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 108.85,
-        "overall_score": 67.9,
+        "overall_score": 68.1,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -1053,7 +1080,7 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 56.8,
+            "score": 57.6,
             "horizon": "단기",
             "reason": "'Real Estate' 테마 거래량이 평소 대비 2.2배 급증, 섹터 강도 상위 78%",
             "risk": "보통",
@@ -1140,7 +1167,7 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 57.7,
+            "score": 58.0,
             "horizon": "단기",
             "reason": "'Consumer Staples' 테마 거래량이 평소 대비 2.3배 급증, 섹터 강도 상위 88%",
             "risk": "보통",
@@ -1163,7 +1190,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 245.48,
-        "overall_score": 67.0,
+        "overall_score": 66.9,
         "target_horizon": "중기",
         "primary_criterion": "beneficiary",
         "primary_label": "간접 수혜주(리드-래그)",
@@ -1209,9 +1236,9 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 50.9,
+            "score": 51.2,
             "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.5배 급증, 섹터 강도 상위 28%",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.6배 급증, 섹터 강도 상위 28%",
             "risk": "보통",
             "available": true
           },
@@ -1232,7 +1259,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 58.8,
-        "overall_score": 78.7,
+        "overall_score": 78.6,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1287,9 +1314,9 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 50.9,
+            "score": 51.2,
             "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.5배 급증, 섹터 강도 상위 28%",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.6배 급증, 섹터 강도 상위 28%",
             "risk": "보통",
             "available": true
           },
@@ -1319,7 +1346,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 115.69,
-        "overall_score": 77.9,
+        "overall_score": 77.8,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1365,9 +1392,9 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 50.9,
+            "score": 51.2,
             "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.5배 급증, 섹터 강도 상위 28%",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.6배 급증, 섹터 강도 상위 28%",
             "risk": "보통",
             "available": true
           },
@@ -1392,11 +1419,11 @@
         ]
       },
       {
-        "ticker": "WDC",
-        "name": "Western Digital",
+        "ticker": "ASML",
+        "name": "ASML",
         "market": "US",
         "currency": "USD",
-        "current_price": 365.1,
+        "current_price": 1434.43,
         "overall_score": 77.3,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
@@ -1407,54 +1434,54 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
+            "score": 84.3,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +59% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +32% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 76.3,
+            "score": 79.1,
             "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +34% 급등, 본 종목은 +20%에 그쳐 갭 존재 — 동시점 상관 0.63(시차 추종관계 약함)",
+            "reason": "연관 대장주 Jabil 최근 5일 +34% 급등, 본 종목은 +9%에 그쳐 갭 존재 — 동시점 상관 0.67(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
-            "score": 69.3,
+            "score": 62.6,
             "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +3.2%p 변화, 직전 실적 컨센서스 +12.4% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 50.9,
-            "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.5배 급증, 섹터 강도 상위 28%",
+            "reason": "애널리스트 강세 비중 +2.4%p 변화, 직전 실적 컨센서스 +17.1% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 78.9,
+            "score": 86.4,
             "horizon": "장기",
-            "reason": "업종 평균 PER 104.7·PBR 15.5 대비 PER 12.2·PBR 22.5로 22% 저평가, ROE 114%·영업이익률 33%로 수익성 양호",
+            "reason": "업종 평균 PER 104.7·PBR 15.5 대비 PER 45.0·PBR 14.5로 32% 저평가, ROE 42%·영업이익률 35%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 46.7,
+            "score": 51.4,
             "horizon": "단기",
-            "reason": "RSI 60, 볼린저밴드 위치 95%(하단 지지)",
+            "reason": "RSI 56, 볼린저밴드 위치 100%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 51.2,
+            "horizon": "단기",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 1.6배 급증, 섹터 강도 상위 28%",
             "risk": "보통",
             "available": true
           }
@@ -1469,7 +1496,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-19T00:22:56.594944+00:00"
+      "as_of": "2026-12-19T23:50:16.254285+00:00"
     }
   }
 }

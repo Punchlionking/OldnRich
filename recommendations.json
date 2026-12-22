@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:48:04.527219+00:00",
+  "generated_at": "2026-12-22T14:55:55.045268+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -855,81 +855,12 @@
     ],
     "US": [
       {
-        "ticker": "TDY",
-        "name": "Teledyne Technologies",
+        "ticker": "BEN",
+        "name": "Franklin Resources",
         "market": "US",
         "currency": "USD",
-        "current_price": 674.01,
-        "overall_score": 74.5,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 27.0,
-            "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 0.3배 급증, 섹터 강도 상위 32%",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 76.0,
-            "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.52(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 53.6,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +2.0%p 변화, 직전 실적 컨센서스 +7.8% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 60.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +20% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 82.7,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 29.3·PBR 2.3로 79% 저평가, ROE 9%·영업이익률 20%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 47.9,
-            "horizon": "단기",
-            "reason": "RSI 59, MACD 골든크로스 발생, 볼린저밴드 위치 83%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "ASML",
-        "name": "ASML",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 1387.91,
-        "overall_score": 74.1,
+        "current_price": 30.68,
+        "overall_score": 74.9,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -939,45 +870,54 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 76.6,
+            "score": 80.6,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +28% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 79.1,
-            "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +9%에 그쳐 갭 존재 — 동시점 상관 0.67(시차 추종관계 약함)",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +30% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "est_revision",
             "label": "추정치 상향·서프라이즈",
-            "score": 62.6,
+            "score": 72.9,
             "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +2.4%p 변화, 직전 실적 컨센서스 +17.1% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "reason": "애널리스트 강세 비중 +3.5%p 변화, 직전 실적 컨센서스 +20.6% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 56.5,
+            "score": 65.3,
             "horizon": "단기",
-            "reason": "RSI 51, 볼린저밴드 위치 82%(하단 지지)",
+            "reason": "RSI 37(과매도 반등), 볼린저밴드 위치 19%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 66.6,
+            "horizon": "중기",
+            "reason": "연관 대장주 Upstart 최근 5일 +17% 급등, 본 종목은 +3%에 그쳐 갭 존재 — 동시점 상관 0.48(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 86.5,
+            "score": 70.1,
             "horizon": "장기",
-            "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 45.0·PBR 14.5로 32% 저평가, ROE 42%·영업이익률 35%로 수익성 양호",
+            "reason": "업종 평균 PER 18.4·PBR 4.9 대비 PER 14.5·PBR 1.4로 47% 저평가, ROE 9%·영업이익률 12%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -988,8 +928,8 @@
         "name": "Texas Instruments",
         "market": "US",
         "currency": "USD",
-        "current_price": 294.24,
-        "overall_score": 73.7,
+        "current_price": 285.16,
+        "overall_score": 74.3,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1001,7 +941,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +60% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +47% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1019,7 +959,7 @@
             "label": "간접 수혜주(리드-래그)",
             "score": 76.7,
             "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +12%에 그쳐 갭 존재 — 동시점 상관 0.56(시차 추종관계 약함)",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +10%에 그쳐 갭 존재 — 동시점 상관 0.56(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1029,6 +969,15 @@
             "score": 68.4,
             "horizon": "중기",
             "reason": "애널리스트 강세 비중 +4.0%p 변화, 직전 실적 컨센서스 +7.3% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 57.2,
+            "horizon": "단기",
+            "reason": "RSI 51, 볼린저밴드 위치 60%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1051,15 +1000,6 @@
             "available": true
           },
           {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 53.0,
-            "horizon": "단기",
-            "reason": "RSI 54, 볼린저밴드 위치 79%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
             "key": "fscore",
             "label": "퀄리티(F-Score)",
             "score": 66.7,
@@ -1071,12 +1011,12 @@
         ]
       },
       {
-        "ticker": "TSM",
-        "name": "TSMC",
+        "ticker": "TDY",
+        "name": "Teledyne Technologies",
         "market": "US",
         "currency": "USD",
-        "current_price": 354.98,
-        "overall_score": 72.1,
+        "current_price": 669.48,
+        "overall_score": 74.0,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1086,9 +1026,78 @@
           {
             "key": "theme",
             "label": "테마 급부상",
-            "score": 27.0,
+            "score": 25.0,
             "horizon": "단기",
-            "reason": "'Information Technology' 테마 거래량이 평소 대비 0.3배 급증, 섹터 강도 상위 32%",
+            "reason": "'Information Technology' 테마 거래량이 평소 대비 0.2배 급증, 섹터 강도 상위 38%",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 76.0,
+            "horizon": "중기",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +4%에 그쳐 갭 존재 — 동시점 상관 0.53(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 53.6,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +2.0%p 변화, 직전 실적 컨센서스 +7.8% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 51.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +16% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 82.7,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 29.3·PBR 2.3로 79% 저평가, ROE 9%·영업이익률 20%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 50.3,
+            "horizon": "단기",
+            "reason": "RSI 57, 볼린저밴드 위치 73%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "TSM",
+        "name": "TSMC",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 342.86,
+        "overall_score": 70.5,
+        "target_horizon": "단기",
+        "primary_criterion": "quant",
+        "primary_label": "퀀트·차트 신호",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 66.5,
+            "horizon": "단기",
+            "reason": "RSI 46, 볼린저밴드 위치 43%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1106,7 +1115,7 @@
             "label": "간접 수혜주(리드-래그)",
             "score": 79.3,
             "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +10%에 그쳐 갭 존재 — 동시점 상관 0.68(시차 추종관계 약함)",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +8%에 그쳐 갭 존재 — 동시점 상관 0.68(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1118,34 +1127,16 @@
             "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 20.6·PBR 7.3로 67% 저평가, ROE 41%·영업이익률 58%로 수익성 양호",
             "risk": "보통",
             "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 58.6,
-            "horizon": "단기",
-            "reason": "RSI 49, 볼린저밴드 위치 59%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 60.1,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +20% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
           }
         ]
       },
       {
-        "ticker": "ROST",
-        "name": "Ross Stores",
+        "ticker": "TER",
+        "name": "Teradyne",
         "market": "US",
         "currency": "USD",
-        "current_price": 196.07,
-        "overall_score": 65.0,
+        "current_price": 222.96,
+        "overall_score": 68.7,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -1155,63 +1146,36 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 73.5,
+            "score": 71.6,
             "horizon": "단기",
-            "reason": "RSI 37(과매도 반등), 볼린저밴드 위치 33%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 63.1,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +4.5%p 변화, 직전 실적 컨센서스 +4.1% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "roic",
-            "label": "자본효율(ROIC)",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "ROIC 19.9% vs WACC 9.0% → 스프레드 +10.9%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 63.4,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +22% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 78.4,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.06 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 83.4,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 32.6·PBR 19.5 대비 PER 23.7·PBR 9.9로 38% 저평가, ROE 42%·영업이익률 14%로 수익성 양호",
+            "reason": "RSI 44, 볼린저밴드 위치 35%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 60.5,
+            "score": 80.2,
             "horizon": "중기",
-            "reason": "연관 대장주 Lucid 최근 5일 +16% 급등, 본 종목은 +2%에 그쳐 갭 존재 — 동시점 상관 0.18(시차 추종관계 약함)",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +2%에 그쳐 갭 존재 — 동시점 상관 0.72(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 100.0,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 28.9·PBR 10.8로 51% 저평가, ROE 42%·영업이익률 32%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 51.1,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +1.2%p 변화, 직전 실적 컨센서스 +9.1% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
             "risk": "보통",
             "available": true
           }
@@ -1222,8 +1186,8 @@
         "name": "Intel",
         "market": "US",
         "currency": "USD",
-        "current_price": 57.67,
-        "overall_score": 86.1,
+        "current_price": 55.92,
+        "overall_score": 86.0,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1235,7 +1199,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +53% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +41% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1244,7 +1208,16 @@
             "label": "간접 수혜주(리드-래그)",
             "score": 76.9,
             "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +11%에 그쳐 갭 존재 — 동시점 상관 0.57(시차 추종관계 약함)",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +9%에 그쳐 갭 존재 — 동시점 상관 0.57(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 67.3,
+            "horizon": "단기",
+            "reason": "RSI 45, 볼린저밴드 위치 43%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1263,15 +1236,6 @@
             "score": 55.0,
             "horizon": "중기",
             "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 61.1,
-            "horizon": "단기",
-            "reason": "RSI 47, 볼린저밴드 위치 56%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1296,81 +1260,12 @@
         ]
       },
       {
-        "ticker": "Q",
-        "name": "Qnity Electronics",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 113.29,
-        "overall_score": 82.8,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 97.5,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +39% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 79.1,
-            "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +10%에 그쳐 갭 존재 — 동시점 상관 0.67(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 44.9,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +19.0% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 52.9,
-            "horizon": "단기",
-            "reason": "RSI 51, 볼린저밴드 위치 58%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 80.2,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 38.5·PBR 2.4로 74% 저평가, ROE 8%·영업이익률 21%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
         "ticker": "WDC",
         "name": "Western Digital",
         "market": "US",
         "currency": "USD",
-        "current_price": 359.11,
-        "overall_score": 82.3,
+        "current_price": 347.34,
+        "overall_score": 82.9,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1382,7 +1277,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +68% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +48% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1391,7 +1286,7 @@
             "label": "간접 수혜주(리드-래그)",
             "score": 78.3,
             "horizon": "중기",
-            "reason": "연관 대장주 Jabil 최근 5일 +32% 급등, 본 종목은 +14%에 그쳐 갭 존재 — 동시점 상관 0.63(시차 추종관계 약함)",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +11%에 그쳐 갭 존재 — 동시점 상관 0.63(시차 추종관계 약함)",
             "risk": "보통",
             "available": true
           },
@@ -1405,6 +1300,15 @@
             "available": true
           },
           {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 52.4,
+            "horizon": "단기",
+            "reason": "RSI 55, 볼린저밴드 위치 73%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
             "key": "undervalued",
             "label": "저평가 우량주",
             "score": 78.9,
@@ -1412,13 +1316,73 @@
             "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 12.2·PBR 22.5로 22% 저평가, ROE 114%·영업이익률 33%로 수익성 양호",
             "risk": "보통",
             "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "Q",
+        "name": "Qnity Electronics",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 109.31,
+        "overall_score": 82.7,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 72.7,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +26% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 79.1,
+            "horizon": "중기",
+            "reason": "연관 대장주 Jabil 최근 5일 +27% 급등, 본 종목은 +6%에 그쳐 갭 존재 — 동시점 상관 0.67(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "insider",
+            "label": "내부자 군집매수",
+            "score": 55.0,
+            "horizon": "중기",
+            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
+            "risk": "보통",
+            "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 48.6,
+            "score": 59.9,
             "horizon": "단기",
-            "reason": "RSI 58, 볼린저밴드 위치 87%(하단 지지)",
+            "reason": "RSI 47, 볼린저밴드 위치 40%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 44.9,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +19.0% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 80.2,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 105.6·PBR 15.5 대비 PER 38.5·PBR 2.4로 74% 저평가, ROE 8%·영업이익률 21%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1433,7 +1397,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-21T16:48:04.527219+00:00"
+      "as_of": "2026-12-22T14:55:55.045268+00:00"
     }
   }
 }

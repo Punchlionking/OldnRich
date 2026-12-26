@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:41:20.022578+00:00",
+  "generated_at": "2026-12-26T01:04:39.771295+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -947,7 +947,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 311.5,
-        "overall_score": 75.5,
+        "overall_score": 75.7,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1067,7 +1067,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 84.25,
-        "overall_score": 68.3,
+        "overall_score": 68.5,
         "target_horizon": "중기",
         "primary_criterion": "beneficiary",
         "primary_label": "간접 수혜주(리드-래그)",
@@ -1232,7 +1232,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 41.91,
-        "overall_score": 83.3,
+        "overall_score": 83.4,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1310,7 +1310,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 31.39,
-        "overall_score": 76.9,
+        "overall_score": 77.2,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1379,7 +1379,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 52.54,
-        "overall_score": 76.6,
+        "overall_score": 77.0,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1442,7 +1442,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-25T14:41:20.022578+00:00"
+      "as_of": "2026-12-26T01:04:39.771295+00:00"
     }
   }
 }

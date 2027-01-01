@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:13:44.335717+00:00",
+  "generated_at": "2027-01-01T01:52:31.663801+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -859,8 +859,8 @@
         "name": "Viatris",
         "market": "US",
         "currency": "USD",
-        "current_price": 19.07,
-        "overall_score": 80.5,
+        "current_price": 19.12,
+        "overall_score": 83.0,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -872,7 +872,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +56% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +62% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -897,96 +897,9 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 63.8,
+            "score": 63.3,
             "horizon": "단기",
-            "reason": "RSI 42, 볼린저밴드 위치 19%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "PPG",
-        "name": "PPG Industries",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 114.03,
-        "overall_score": 72.6,
-        "target_horizon": "단기",
-        "primary_criterion": "theme",
-        "primary_label": "테마 급부상",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "theme",
-            "label": "테마 급부상",
-            "score": 33.0,
-            "horizon": "단기",
-            "reason": "'Materials' 테마 거래량이 평소 대비 0.2배 급증, 섹터 강도 상위 18%",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 52.4,
-            "horizon": "중기",
-            "reason": "연관 대장주 Freeport-McMoRan 최근 5일 +11% 급등, 본 종목은 -2%에 그쳐 갭 존재 — 동시점 상관 0.38(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 52.1,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +3.2%p 변화, 직전 실적 컨센서스 +4.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 61.1,
-            "horizon": "단기",
-            "reason": "RSI 39(과매도 반등), 볼린저밴드 위치 24%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 62.5,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +21% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 66.7,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 74.1,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 31.2·PBR 3.6 대비 PER 16.5·PBR 2.9로 33% 저평가, ROE 19%·영업이익률 13%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 58.3,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.02 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "reason": "RSI 43, 볼린저밴드 위치 18%(하단 지지)",
             "risk": "보통",
             "available": true
           }
@@ -997,8 +910,8 @@
         "name": "West Pharmaceutical Services",
         "market": "US",
         "currency": "USD",
-        "current_price": 374.39,
-        "overall_score": 72.6,
+        "current_price": 377.15,
+        "overall_score": 72.9,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1008,7 +921,7 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 88.7,
+            "score": 88.3,
             "horizon": "중기",
             "reason": "최근 1개월 제외 과거 12개월 수익률 +34% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
@@ -1017,18 +930,18 @@
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 96.9,
+            "score": 96.7,
             "horizon": "장기",
-            "reason": "업종 평균 PER 51.8·PBR 33.0 대비 PER 43.6·PBR 6.2로 48% 저평가, ROE 21%·영업이익률 23%로 수익성 양호",
+            "reason": "업종 평균 PER 51.8·PBR 33.0 대비 PER 44.0·PBR 6.2로 48% 저평가, ROE 21%·영업이익률 23%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 62.1,
+            "score": 59.2,
             "horizon": "단기",
-            "reason": "RSI 46, 볼린저밴드 위치 56%(하단 지지)",
+            "reason": "RSI 49, 볼린저밴드 위치 67%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1075,8 +988,8 @@
         "name": "Bristol Myers Squibb",
         "market": "US",
         "currency": "USD",
-        "current_price": 55.15,
-        "overall_score": 71.8,
+        "current_price": 56.04,
+        "overall_score": 72.6,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -1086,9 +999,9 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 64.3,
+            "score": 76.4,
             "horizon": "단기",
-            "reason": "RSI 37(과매도 반등), 볼린저밴드 위치 32%(하단 지지)",
+            "reason": "RSI 40, MACD 골든크로스 발생, 볼린저밴드 위치 35%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1129,53 +1042,95 @@
             "available": true
           },
           {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 40.1,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +17.0% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 48.7,
+            "score": 52.5,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +14% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +16% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           }
         ]
       },
       {
-        "ticker": "BXP",
-        "name": "BXP",
+        "ticker": "UDR",
+        "name": "UDR",
         "market": "US",
         "currency": "USD",
-        "current_price": 61.38,
-        "overall_score": 70.4,
+        "current_price": 37.66,
+        "overall_score": 67.3,
         "target_horizon": "단기",
-        "primary_criterion": "quant",
-        "primary_label": "퀀트·차트 신호",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
         "risk_level": "보통",
         "pick_type": "core",
         "reasons": [
           {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 71.3,
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 37.0,
             "horizon": "단기",
-            "reason": "RSI 43, 볼린저밴드 위치 3%(하단 지지)",
+            "reason": "'Inc.' 테마 거래량이 평소 대비 0.7배 급증, 섹터 강도 상위 8%",
             "risk": "보통",
             "available": true
           },
           {
             "key": "beneficiary",
             "label": "간접 수혜주(리드-래그)",
-            "score": 43.6,
+            "score": 44.2,
             "horizon": "중기",
-            "reason": "연관 대장주 Okta 최근 5일 +10% 급등, 본 종목은 -3%에 그쳐 갭 존재 — 동시점 상관 0.03(시차 추종관계 약함)",
+            "reason": "연관 대장주 Okta 최근 5일 +12% 급등, 본 종목은 +1%에 그쳐 갭 존재 — 동시점 상관 0.00(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 99.4,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 69.2·PBR 9.9 대비 PER 17.1·PBR 3.7로 69% 저평가, ROE 22%·영업이익률 52%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 83.3,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 6개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 74.8,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.05 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "PFE",
+        "name": "Pfizer",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 26.55,
+        "overall_score": 65.9,
+        "target_horizon": "단기",
+        "primary_criterion": "theme",
+        "primary_label": "테마 급부상",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "theme",
+            "label": "테마 급부상",
+            "score": 33.0,
+            "horizon": "단기",
+            "reason": "'Health Care' 테마 거래량이 평소 대비 0.6배 급증, 섹터 강도 상위 18%",
             "risk": "보통",
             "available": true
           },
@@ -1189,47 +1144,47 @@
             "available": true
           },
           {
-            "key": "fcf_yield",
-            "label": "FCF 수익률",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "FCF 수익률 11.0% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 59.9,
+            "horizon": "단기",
+            "reason": "RSI 40, 볼린저밴드 위치 34%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "fscore",
             "label": "퀄리티(F-Score)",
-            "score": 83.3,
+            "score": 66.7,
             "horizon": "장기",
-            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 7개 항목 환산)",
+            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 40.1,
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 47.1,
             "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +0.0%p 변화, 직전 실적 컨센서스 +40.1% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +14% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "undervalued",
             "label": "저평가 우량주",
-            "score": 83.8,
+            "score": 60.3,
             "horizon": "장기",
-            "reason": "업종 평균 PER 69.2·PBR 9.9 대비 PER 19.1·PBR 2.1로 75% 저평가, ROE 10%·영업이익률 28%로 수익성 양호",
+            "reason": "업종 평균 PER 51.8·PBR 33.0 대비 PER 37.7·PBR 1.6로 61% 저평가, ROE 5%·영업이익률 7%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
           {
             "key": "accruals",
             "label": "발생액 품질",
-            "score": 68.5,
+            "score": 59.5,
             "horizon": "장기",
-            "reason": "발생액 비율 -0.04 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "reason": "발생액 비율 -0.02 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
             "risk": "보통",
             "available": true
           }
@@ -1240,8 +1195,8 @@
         "name": "APA Corporation",
         "market": "US",
         "currency": "USD",
-        "current_price": 43.38,
-        "overall_score": 78.8,
+        "current_price": 42.95,
+        "overall_score": 79.2,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1253,7 +1208,7 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +95% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +84% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1262,7 +1217,7 @@
             "label": "저평가 우량주",
             "score": 100.0,
             "horizon": "장기",
-            "reason": "업종 평균 PER 15.5·PBR 3.1 대비 PER 6.5·PBR 1.4로 56% 저평가, ROE 32%·영업이익률 43%로 수익성 양호",
+            "reason": "업종 평균 PER 15.6·PBR 3.1 대비 PER 6.5·PBR 1.4로 56% 저평가, ROE 32%·영업이익률 43%로 수익성 양호",
             "risk": "보통",
             "available": true
           },
@@ -1305,21 +1260,21 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 46.0,
+            "score": 47.4,
             "horizon": "단기",
-            "reason": "RSI 52, 볼린저밴드 위치 65%(하단 지지)",
+            "reason": "RSI 50, 볼린저밴드 위치 57%(하단 지지)",
             "risk": "보통",
             "available": true
           }
         ]
       },
       {
-        "ticker": "INTC",
-        "name": "Intel",
+        "ticker": "TXN",
+        "name": "Texas Instruments",
         "market": "US",
         "currency": "USD",
-        "current_price": 56.27,
-        "overall_score": 78.3,
+        "current_price": 287.08,
+        "overall_score": 77.4,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1331,7 +1286,85 @@
             "label": "중기 모멘텀(12-1)",
             "score": 100.0,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +69% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +60% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 66.0,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +4.0%p 변화, 직전 실적 컨센서스 +7.3% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 97.8,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 84.8·PBR 15.5 대비 PER 36.9·PBR 9.7로 47% 저평가, ROE 41%·영업이익률 41%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "roic",
+            "label": "자본효율(ROIC)",
+            "score": 74.3,
+            "horizon": "장기",
+            "reason": "ROIC 15.1% vs WACC 9.0% → 스프레드 +6.1%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 81.1,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.06 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 57.6,
+            "horizon": "단기",
+            "reason": "RSI 50, 볼린저밴드 위치 57%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 66.7,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 56.57,
+        "overall_score": 76.4,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 100.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +50% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
@@ -1356,9 +1389,9 @@
           {
             "key": "quant",
             "label": "퀀트·차트 신호",
-            "score": 60.2,
+            "score": 61.5,
             "horizon": "단기",
-            "reason": "RSI 45, 볼린저밴드 위치 47%(하단 지지)",
+            "reason": "RSI 46, 볼린저밴드 위치 48%(하단 지지)",
             "risk": "보통",
             "available": true
           },
@@ -1381,84 +1414,6 @@
             "available": true
           }
         ]
-      },
-      {
-        "ticker": "TXN",
-        "name": "Texas Instruments",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 285.51,
-        "overall_score": 78.0,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +70% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 66.0,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +4.0%p 변화, 직전 실적 컨센서스 +7.3% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 97.4,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 84.9·PBR 15.5 대비 PER 37.7·PBR 9.7로 47% 저평가, ROE 41%·영업이익률 41%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "roic",
-            "label": "자본효율(ROIC)",
-            "score": 74.3,
-            "horizon": "장기",
-            "reason": "ROIC 15.1% vs WACC 9.0% → 스프레드 +6.1%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "accruals",
-            "label": "발생액 품질",
-            "score": 81.1,
-            "horizon": "장기",
-            "reason": "발생액 비율 -0.06 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "fscore",
-            "label": "퀄리티(F-Score)",
-            "score": 66.7,
-            "horizon": "장기",
-            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 55.1,
-            "horizon": "단기",
-            "reason": "RSI 49, 볼린저밴드 위치 53%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
       }
     ]
   },
@@ -1469,7 +1424,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2026-12-31T15:13:44.335717+00:00"
+      "as_of": "2027-01-01T01:52:31.663801+00:00"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:45:37.845179+00:00",
+  "generated_at": "2027-01-02T01:56:34.704144+00:00",
   "version": 2,
   "markets": {
     "KR": [
@@ -911,7 +911,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 65.2,
-        "overall_score": 74.0,
+        "overall_score": 74.1,
         "target_horizon": "단기",
         "primary_criterion": "quant",
         "primary_label": "퀀트·차트 신호",
@@ -957,12 +957,12 @@
         ]
       },
       {
-        "ticker": "BEN",
-        "name": "Franklin Resources",
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
         "market": "US",
         "currency": "USD",
-        "current_price": 30.27,
-        "overall_score": 72.3,
+        "current_price": 337.33,
+        "overall_score": 73.0,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -972,123 +972,63 @@
           {
             "key": "mom_12_1",
             "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
+            "score": 79.2,
             "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +47% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 66.2,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +3.5%p 변화, 직전 실적 컨센서스 +20.6% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 70.1,
-            "horizon": "단기",
-            "reason": "RSI 35(과매도 반등), 볼린저밴드 위치 22%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "insider",
-            "label": "내부자 군집매수",
-            "score": 55.0,
-            "horizon": "중기",
-            "reason": "최근 90일 내부자 1명 군집 매수(순매수 우위) — 긍정 신호",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 70.2,
-            "horizon": "장기",
-            "reason": "업종 평균 PER 19.1·PBR 4.9 대비 PER 15.0·PBR 1.4로 47% 저평가, ROE 9%·영업이익률 12%로 수익성 양호",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
-        "ticker": "PPG",
-        "name": "PPG Industries",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 113.74,
-        "overall_score": 70.9,
-        "target_horizon": "중기",
-        "primary_criterion": "beneficiary",
-        "primary_label": "간접 수혜주(리드-래그)",
-        "risk_level": "보통",
-        "pick_type": "core",
-        "reasons": [
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 46.6,
-            "horizon": "중기",
-            "reason": "연관 대장주 Freeport-McMoRan 최근 5일 +9% 급등, 본 종목은 -2%에 그쳐 갭 존재 — 동시점 상관 0.38(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "est_revision",
-            "label": "추정치 상향·서프라이즈",
-            "score": 52.1,
-            "horizon": "중기",
-            "reason": "애널리스트 강세 비중 +3.2%p 변화, 직전 실적 컨센서스 +4.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 62.3,
-            "horizon": "단기",
-            "reason": "RSI 39(과매도 반등), 볼린저밴드 위치 22%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 58.1,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +19% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +30% — 학술적으로 검증된 중기 모멘텀 팩터",
             "risk": "보통",
             "available": true
           },
           {
             "key": "fscore",
             "label": "퀄리티(F-Score)",
-            "score": 66.7,
+            "score": 100.0,
             "horizon": "장기",
-            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "reason": "Piotroski F-Score 9/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
             "risk": "보통",
             "available": true
           },
           {
-            "key": "undervalued",
-            "label": "저평가 우량주",
-            "score": 74.1,
+            "key": "roic",
+            "label": "자본효율(ROIC)",
+            "score": 100.0,
             "horizon": "장기",
-            "reason": "업종 평균 PER 31.2·PBR 3.6 대비 PER 16.5·PBR 2.9로 33% 저평가, ROE 19%·영업이익률 13%로 수익성 양호",
+            "reason": "ROIC 53.2% vs WACC 9.0% → 스프레드 +44.2%p (가치창출) — 부채 레버리지에 안 휘둘리는 효율 지표",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 51.8,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +3.5%p 변화, 직전 실적 컨센서스 +3.6% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 58.3,
+            "horizon": "단기",
+            "reason": "RSI 44, 볼린저밴드 위치 38%(하단 지지)",
             "risk": "보통",
             "available": true
           },
           {
             "key": "accruals",
             "label": "발생액 품질",
-            "score": 58.3,
+            "score": 66.0,
             "horizon": "장기",
-            "reason": "발생액 비율 -0.02 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "reason": "발생액 비율 -0.03 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 55.0,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 84.8·PBR 15.5 대비 PER 38.0·PBR 44.1로 0% 저평가, ROE 128%·영업이익률 33%로 수익성 양호",
             "risk": "보통",
             "available": true
           }
@@ -1100,7 +1040,7 @@
         "market": "US",
         "currency": "USD",
         "current_price": 55.3,
-        "overall_score": 70.8,
+        "overall_score": 71.1,
         "target_horizon": "단기",
         "primary_criterion": "theme",
         "primary_label": "테마 급부상",
@@ -1173,12 +1113,90 @@
         ]
       },
       {
+        "ticker": "PPG",
+        "name": "PPG Industries",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 113.74,
+        "overall_score": 71.0,
+        "target_horizon": "중기",
+        "primary_criterion": "beneficiary",
+        "primary_label": "간접 수혜주(리드-래그)",
+        "risk_level": "보통",
+        "pick_type": "core",
+        "reasons": [
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 46.6,
+            "horizon": "중기",
+            "reason": "연관 대장주 Freeport-McMoRan 최근 5일 +9% 급등, 본 종목은 -2%에 그쳐 갭 존재 — 동시점 상관 0.38(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "est_revision",
+            "label": "추정치 상향·서프라이즈",
+            "score": 52.1,
+            "horizon": "중기",
+            "reason": "애널리스트 강세 비중 +3.2%p 변화, 직전 실적 컨센서스 +4.9% 상회 — 목표가 '수준'보다 예측력 높은 '방향' 신호(PEAD)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 62.3,
+            "horizon": "단기",
+            "reason": "RSI 39(과매도 반등), 볼린저밴드 위치 22%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 58.1,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +19% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "fscore",
+            "label": "퀄리티(F-Score)",
+            "score": 66.7,
+            "horizon": "장기",
+            "reason": "Piotroski F-Score 7/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 8개 항목 환산)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "undervalued",
+            "label": "저평가 우량주",
+            "score": 74.1,
+            "horizon": "장기",
+            "reason": "업종 평균 PER 31.2·PBR 3.6 대비 PER 16.5·PBR 2.9로 33% 저평가, ROE 19%·영업이익률 13%로 수익성 양호",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "accruals",
+            "label": "발생액 품질",
+            "score": 58.3,
+            "horizon": "장기",
+            "reason": "발생액 비율 -0.02 (현금흐름이 이익을 뒷받침) — Sloan 발생액 이상현상 필터",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
         "ticker": "INTC",
         "name": "Intel",
         "market": "US",
         "currency": "USD",
         "current_price": 55.52,
-        "overall_score": 78.0,
+        "overall_score": 78.1,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1242,54 +1260,12 @@
         ]
       },
       {
-        "ticker": "LITE",
-        "name": "Lumentum",
-        "market": "US",
-        "currency": "USD",
-        "current_price": 605.44,
-        "overall_score": 76.4,
-        "target_horizon": "중기",
-        "primary_criterion": "mom_12_1",
-        "primary_label": "중기 모멘텀(12-1)",
-        "risk_level": "높음",
-        "pick_type": "longtail",
-        "reasons": [
-          {
-            "key": "mom_12_1",
-            "label": "중기 모멘텀(12-1)",
-            "score": 100.0,
-            "horizon": "중기",
-            "reason": "최근 1개월 제외 과거 12개월 수익률 +50% — 학술적으로 검증된 중기 모멘텀 팩터",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "beneficiary",
-            "label": "간접 수혜주(리드-래그)",
-            "score": 40.8,
-            "horizon": "중기",
-            "reason": "연관 대장주 Gen Digital 최근 5일 +7% 급등, 본 종목은 -6%에 그쳐 갭 존재 — 동시점 상관 0.00(시차 추종관계 약함)",
-            "risk": "보통",
-            "available": true
-          },
-          {
-            "key": "quant",
-            "label": "퀀트·차트 신호",
-            "score": 63.4,
-            "horizon": "단기",
-            "reason": "RSI 47, 볼린저밴드 위치 45%(하단 지지)",
-            "risk": "보통",
-            "available": true
-          }
-        ]
-      },
-      {
         "ticker": "APA",
         "name": "APA Corporation",
         "market": "US",
         "currency": "USD",
         "current_price": 42.64,
-        "overall_score": 76.2,
+        "overall_score": 76.7,
         "target_horizon": "중기",
         "primary_criterion": "mom_12_1",
         "primary_label": "중기 모멘텀(12-1)",
@@ -1342,20 +1318,11 @@
             "available": true
           },
           {
-            "key": "fcf_yield",
-            "label": "FCF 수익률",
-            "score": 100.0,
-            "horizon": "장기",
-            "reason": "FCF 수익률 29.7% (잉여현금흐름/기업가치) — 회계조정에 강건한 현금 기반 밸류",
-            "risk": "보통",
-            "available": true
-          },
-          {
             "key": "fscore",
             "label": "퀄리티(F-Score)",
-            "score": 50.0,
+            "score": 83.3,
             "horizon": "장기",
-            "reason": "Piotroski F-Score 6/9 (수익성·재무건전성·영업효율 종합) — 보통 (평가 6개 항목 환산)",
+            "reason": "Piotroski F-Score 8/9 (수익성·재무건전성·영업효율 종합) — 우량 (평가 6개 항목 환산)",
             "risk": "보통",
             "available": true
           },
@@ -1365,6 +1332,48 @@
             "score": 49.3,
             "horizon": "단기",
             "reason": "RSI 49, 볼린저밴드 위치 57%(하단 지지)",
+            "risk": "보통",
+            "available": true
+          }
+        ]
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum",
+        "market": "US",
+        "currency": "USD",
+        "current_price": 605.44,
+        "overall_score": 76.3,
+        "target_horizon": "중기",
+        "primary_criterion": "mom_12_1",
+        "primary_label": "중기 모멘텀(12-1)",
+        "risk_level": "높음",
+        "pick_type": "longtail",
+        "reasons": [
+          {
+            "key": "mom_12_1",
+            "label": "중기 모멘텀(12-1)",
+            "score": 100.0,
+            "horizon": "중기",
+            "reason": "최근 1개월 제외 과거 12개월 수익률 +50% — 학술적으로 검증된 중기 모멘텀 팩터",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "beneficiary",
+            "label": "간접 수혜주(리드-래그)",
+            "score": 40.8,
+            "horizon": "중기",
+            "reason": "연관 대장주 Gen Digital 최근 5일 +7% 급등, 본 종목은 -6%에 그쳐 갭 존재 — 동시점 상관 0.00(시차 추종관계 약함)",
+            "risk": "보통",
+            "available": true
+          },
+          {
+            "key": "quant",
+            "label": "퀀트·차트 신호",
+            "score": 63.4,
+            "horizon": "단기",
+            "reason": "RSI 47, 볼린저밴드 위치 45%(하단 지지)",
             "risk": "보통",
             "available": true
           }
@@ -1379,7 +1388,7 @@
     },
     "US": {
       "source": "real",
-      "as_of": "2027-01-01T15:45:37.845179+00:00"
+      "as_of": "2027-01-02T01:56:34.704144+00:00"
     }
   }
 }
